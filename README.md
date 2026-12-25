@@ -1,6 +1,7 @@
 # ABNF Language Support
 
 [![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/37754-abnf-language-support?label=JetBrains%20Marketplace)](https://plugins.jetbrains.com/plugin/37754-abnf-language-support)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/37754-abnf-language-support)](https://plugins.jetbrains.com/plugin/37754-abnf-language-support)
 
 ABNF (RFC 5234, RFC 7405) support for PhpStorm and other JetBrains IDEs, 2023.3 or newer.
 Also accepts the `#rule` list extension used in the HTTP specifications.
