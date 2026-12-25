@@ -1,0 +1,8 @@
+; Small example: a simplified HTTP request line
+request-line = method SP target SP version CRLF
+method       = %s"GET" / %s"HEAD"
+method       =/ %s"POST"
+target       = 1*( "/" *pchar ) [ "?" *pchar ]
+version      = "HTTP/" DIGIT "." DIGIT
+pchar        = ALPHA / DIGIT / "-" / "." / "_" / "~" /
+               "%" 2HEXDIG

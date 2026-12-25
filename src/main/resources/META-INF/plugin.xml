@@ -1,0 +1,38 @@
+<idea-plugin>
+    <id>abnf-language-support</id>
+    <name>ABNF Language Support</name>
+    <version>1.0.3</version>
+    <vendor>ABNF Language Support</vendor>
+    <idea-version since-build="233"/>
+
+    <description><![CDATA[
+        <p>Editing support for ABNF grammars (RFC 5234, with RFC 7405 case-sensitive strings and the
+        <code>#rule</code> list extension from the HTTP specifications).</p>
+        <ul>
+            <li>Syntax highlighting with configurable colors</li>
+            <li>Go to definition, Find Usages, Rename and completion for rules</li>
+            <li>Built-in core rules such as ALPHA, DIGIT and CRLF</li>
+            <li>Checks for undefined and duplicate rules, bad ranges, repeats and indentation</li>
+            <li>Structure view, folding, brace matching and commenting</li>
+        </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.lang</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <fileType name="ABNF" implementationClass="abnf.AbnfFileType" fieldName="INSTANCE"
+                  language="ABNF" extensions="abnf"/>
+        <lang.parserDefinition language="ABNF" implementationClass="abnf.AbnfParserDefinition"/>
+        <lang.syntaxHighlighterFactory language="ABNF" implementationClass="abnf.AbnfHighlighter$Factory"/>
+        <colorSettingsPage implementation="abnf.AbnfColorSettingsPage"/>
+        <annotator language="ABNF" implementationClass="abnf.AbnfAnnotator"/>
+        <lang.commenter language="ABNF" implementationClass="abnf.AbnfCommenter"/>
+        <lang.braceMatcher language="ABNF" implementationClass="abnf.AbnfBraceMatcher"/>
+        <lang.foldingBuilder language="ABNF" implementationClass="abnf.AbnfFoldingBuilder"/>
+        <lang.findUsagesProvider language="ABNF" implementationClass="abnf.AbnfFindUsagesProvider"/>
+        <lang.namesValidator language="ABNF" implementationClass="abnf.AbnfNamesValidator"/>
+        <lang.documentationProvider language="ABNF" implementationClass="abnf.AbnfDocumentationProvider"/>
+        <lang.psiStructureViewFactory language="ABNF" implementationClass="abnf.AbnfStructureViewFactory"/>
+    </extensions>
+</idea-plugin>
