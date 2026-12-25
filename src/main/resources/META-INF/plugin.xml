@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>abnf-language-support</id>
     <name>ABNF Language Support</name>
-    <version>1.0.3</version>
+    <version>1.0.4</version>
     <vendor url="https://davekok.nl">davekok</vendor>
     <idea-version since-build="233"/>
 

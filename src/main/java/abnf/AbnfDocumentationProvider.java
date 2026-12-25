@@ -19,6 +19,6 @@ public final class AbnfDocumentationProvider implements DocumentationProvider {
     }
 
     private static String definition(AbnfRule rule) {
-        return StringUtil.escapeXml(rule.getName() + " = " + rule.getElementsText());
+        return StringUtil.escapeXmlEntities(rule.getName() + " = " + rule.getElementsText());
     }
 }
