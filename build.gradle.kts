@@ -33,6 +33,10 @@ intellijPlatform {
             untilBuild = provider { null }
         }
     }
+    publishing {
+        // Permanent token from https://plugins.jetbrains.com/author/me/tokens
+        token = providers.environmentVariable("PUBLISH_TOKEN")
+    }
     pluginVerification {
         ides {
             recommended()

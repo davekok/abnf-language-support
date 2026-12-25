@@ -2,7 +2,7 @@
     <id>abnf-language-support</id>
     <name>ABNF Language Support</name>
     <version>1.0.3</version>
-    <vendor>ABNF Language Support</vendor>
+    <vendor url="https://davekok.nl">davekok</vendor>
     <idea-version since-build="233"/>
 
     <description><![CDATA[
